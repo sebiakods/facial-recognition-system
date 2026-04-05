@@ -1,0 +1,7 @@
+
+```txt
+numpy
+opencv-python
+scikit-learn
+matplotlib
+pandas
